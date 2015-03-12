@@ -13,7 +13,7 @@ Mocha tests have a `require` function built-in, meaning that your tests can use 
 
 In order to work with AMD modules, install `amd-loader` locally in the ReactComponents folder
 
-    npm install -g --save-dev amd-loader
+    npm install amd-loader --save-dev 
 
 Now, on the top of every test file, include the following line:
 
