@@ -6,20 +6,6 @@ To install Mocha:
 
 This will make the `mocha` CLI globally available. 
 
-AMD modules
----
-
-Mocha tests have a `require` function built-in, meaning that your tests can use the `require` function without having to install any additional library. The problem is that it only works with CommonJS modules.
-
-In order to work with AMD modules, install `amd-loader` locally in the ReactComponents folder
-
-    npm install amd-loader --save-dev 
-
-Now, on the top of every test file, include the following line:
-
-    require("amd-loader");
-
-That will make the global `require` function work with both CommonJS and AMD modules.
 
 Running Mocha tests
 ---
