@@ -1,3 +1,9 @@
+Unit tests are run through Node.js by default. So, the first thing to do is to make sure all Node modules are installed for the project. The Node modules are described in the `package.json` file. However, the modules themselves are not contained in this repo.
+
+In order to download the Node dependencies according to the `package.json` file, in the ReactComponents root directory, run:
+
+    $ npm install
+
 ReactComponents use [Mocha](http://mochajs.org/) as the test framework.
 
 To install Mocha:
